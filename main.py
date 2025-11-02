@@ -2,7 +2,7 @@ import random
 import discord
 from discord import app_commands
 
-TOKEN = "MTQzNDEwODM4NzkwOTY5NzYxMA.G7jrvr.48ZyepcbhVY4qdaIB4a31xY67KiYcobVr_ntSg"
+TOKEN = "token"
 
 intents = discord.Intents.default()
 client = discord.Client(intents=intents)
